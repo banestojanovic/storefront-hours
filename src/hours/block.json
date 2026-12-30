@@ -1,0 +1,46 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "storefront-hours/hours",
+	"version": "1.0.0",
+	"title": "Storefront Hours",
+	"category": "widgets",
+	"icon": "clock",
+	"description": "Opening hours with a live open or closed status and holiday hours.",
+	"keywords": [ "opening hours", "business hours", "holidays" ],
+	"textdomain": "storefront-hours",
+	"attributes": {
+		"locationName": { "type": "string", "default": "" },
+		"timezone": { "type": "string", "default": "" },
+		"hours": { "type": "object", "default": {} },
+		"specialDays": { "type": "array", "default": [] },
+		"showStatus": { "type": "boolean", "default": true },
+		"structuredData": { "type": "boolean", "default": true }
+	},
+	"example": {
+		"attributes": {
+			"locationName": "Corner Bakery",
+			"showStatus": false,
+			"hours": {
+				"mon": [ { "opens": "08:00", "closes": "16:00" } ],
+				"tue": [ { "opens": "08:00", "closes": "16:00" } ],
+				"wed": [ { "opens": "08:00", "closes": "16:00" } ],
+				"thu": [ { "opens": "08:00", "closes": "16:00" } ],
+				"fri": [ { "opens": "08:00", "closes": "18:00" } ]
+			}
+		}
+	},
+	"supports": {
+		"align": [ "wide" ],
+		"html": false,
+		"interactivity": true,
+		"color": { "gradients": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true }
+	},
+	"editorScript": "file:./index.tsx",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScriptModule": "file:./view.ts",
+	"render": "file:./render.php"
+}

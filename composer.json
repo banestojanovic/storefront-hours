@@ -1,0 +1,40 @@
+{
+	"name": "banestojanovic/storefront-hours",
+	"description": "Opening hours block for WordPress with a live status, holiday hours and structured data.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.1"
+	},
+	"require-dev": {
+		"php-stubs/wordpress-stubs": "*",
+		"phpstan/phpstan": "^2.1",
+		"phpunit/phpunit": "^10.5",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-coding-standards/wpcs": "^3.1"
+	},
+	"autoload": {
+		"psr-4": {
+			"StorefrontHours\\": "includes/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"StorefrontHours\\Tests\\": "tests/php/"
+		}
+	},
+	"scripts": {
+		"analyse": "phpstan analyse",
+		"lint": "phpcs",
+		"test": "phpunit"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
+		"platform": {
+			"php": "8.1.0"
+		},
+		"sort-packages": true
+	}
+}

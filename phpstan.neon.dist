@@ -1,0 +1,8 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+parameters:
+	level: 9
+	paths:
+		- storefront-hours.php
+		- includes
+		- src/hours/render.php

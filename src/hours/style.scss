@@ -1,0 +1,66 @@
+.wp-block-storefront-hours-hours {
+
+	table {
+		border-collapse: collapse;
+		width: 100%;
+	}
+
+	th,
+	td {
+		border-bottom: 1px solid color-mix(in srgb, currentcolor 15%, transparent);
+		font-weight: inherit;
+		padding: 0.5em 0;
+		text-align: start;
+		vertical-align: top;
+	}
+
+	td {
+		font-variant-numeric: tabular-nums;
+		text-align: end;
+	}
+
+	caption {
+		font-weight: 600;
+		padding-top: 1.25em;
+		text-align: start;
+	}
+
+	[aria-current="date"] {
+		font-weight: 700;
+	}
+}
+
+.storefront-hours__name {
+	font-size: 1.25em;
+	font-weight: 700;
+	margin: 0 0 0.25em;
+}
+
+.storefront-hours__status {
+	align-items: baseline;
+	display: flex;
+	gap: 0.5em;
+	margin: 0 0 1em;
+
+	&[hidden] {
+		display: none;
+	}
+
+	&::before {
+		background: #b3261e;
+		border-radius: 50%;
+		content: "";
+		flex: none;
+		height: 0.6em;
+		width: 0.6em;
+	}
+
+	&.is-open::before {
+		background: #1a7f37;
+	}
+}
+
+.storefront-hours__reason {
+	display: block;
+	font-size: 0.875em;
+}
